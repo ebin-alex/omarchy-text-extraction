@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ebinalex.text-extraction",
+  "name": "Text extraction",
+  "version": "1.0.0",
+  "author": "ebinalex",
+  "license": "MIT",
+  "description": "OCR bar button: select a region of the screen and its text lands in the clipboard.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "TextExtraction.qml"
+  },
+  "barWidget": {
+    "displayName": "Text extraction (OCR)",
+    "description": "Extract text from a screenshot region with OCR",
+    "category": "Compositor",
+    "aliases": ["ocr", "text", "tesseract", "screenshot"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
