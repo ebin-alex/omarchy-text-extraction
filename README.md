@@ -1,11 +1,16 @@
 # Text extraction (OCR) — Omarchy plugin
 
+[![Install from the Omarchy Plugin Marketplace](https://img.shields.io/badge/Omarchy%20Plugin%20Marketplace-ebinalex.text--extracti-teal)](https://plugins.omarchy.org/plugin.html?id=ebinalex.text-extraction)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A bar widget for the Omarchy shell. Click it, drag a rectangle over any part of
 the screen, and the text inside that region is recognized with OCR and copied
 to your clipboard. A notification confirms the copy.
 
 It is a thin button over Omarchy's own `omarchy capture text` command, so it
 behaves exactly like the built-in OCR capture.
+
+**Listed on the marketplace:** [plugins.omarchy.org/plugin.html?id=ebinalex.text-extraction](https://plugins.omarchy.org/plugin.html?id=ebinalex.text-extraction)
 
 ## Install
 
